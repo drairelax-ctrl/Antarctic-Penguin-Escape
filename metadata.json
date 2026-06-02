@@ -1,0 +1,6 @@
+{
+  "name": "Antarctic Penguin Escape",
+  "description": "A motion-controlled game where you guide a cute penguin through the Antarctic by moving your body in front of the webcam.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
